@@ -424,5 +424,3 @@ imports: [
     RouterModule.forRoot(appRoutes, {useHash:true} )
 ])
 
-DUDAS:
-como agregar mas de un path en el @Component - Selector
